@@ -1,0 +1,110 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+#navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background: transparent;
+    transition: all 0.4s ease;
+    z-index: 1000;
+}
+
+/* Navbar when scrolled */
+#navbar.scrolled {
+    background: linear-gradient(90deg, #141e30, #243b55);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    padding: 10px 60px;
+}
+
+/* Logo */
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ffffff;
+    transition: 0.3s;
+}
+
+/* Nav Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+/* Hover underline animation */
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background-color: #00f5d4;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* Hover color */
+.nav-links a:hover {
+    color: #00f5d4;
+}
+
+/* Active link */
+.nav-links a.active {
+    color: #00f5d4;
+}
+
+/* Sections */
+.section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    color: white;
+    padding-top: 80px;
+}
+
+/* Different background colors */
+.home { background: #1d3557; }
+.about { background: #457b9d; }
+.services { background: #2a9d8f; }
+.contact { background: #264653; }
+
+/* Responsive */
+@media(max-width: 768px) {
+    #navbar {
+        padding: 15px 30px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+}
